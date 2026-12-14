@@ -66,7 +66,7 @@ function confirmarEmbarque() {
             Confirmar agora
           </button>
 
-          <span v-else class="selo-embarque-ok">✔ Embarque Liberado</span>
+          <span v-else class="selo-embarque-ok">Embarque Liberado</span>
         </div>
       </div>
     </div>
